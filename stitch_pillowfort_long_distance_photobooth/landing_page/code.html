@@ -1,0 +1,349 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pillowfort ♡ — A little photobooth, a little closer.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cream-paper': '#FDF8F3',
+        'blush-ribbon': '#FBE4E6',
+        'warm-gold': '#C9966B',
+        'light-primary': '#80434B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9C5B63',
+        'light-on-primary-container': '#FFEDEE',
+        'light-secondary': '#765659',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDD3D6',
+        'light-on-secondary-container': '#5C3F42',
+        'light-tertiary': '#2A5F41',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#437858',
+        'light-on-tertiary-container': '#C4FED6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#201A1A',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#E4D7D7',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FEF1F1',
+        'light-surface-container': '#F8EBEB',
+        'light-surface-container-high': '#F2E5E5',
+        'light-surface-container-highest': '#ECE0E0',
+        'light-on-surface': '#201A1A',
+        'light-surface-variant': '#F4DDDE',
+        'light-on-surface-variant': '#524344',
+        'light-outline': '#847374',
+        'light-outline-variant': '#D7C1C3',
+        'light-inverse-surface': '#362F2F',
+        'light-inverse-on-surface': '#FBEEEE',
+        'light-inverse-primary': '#FFB2BA',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB2BA',
+        'dark-on-primary': '#532028',
+        'dark-primary-container': '#9C5B63',
+        'dark-on-primary-container': '#FFEDEE',
+        'dark-secondary': '#E5BDC0',
+        'dark-on-secondary': '#44292C',
+        'dark-secondary-container': '#5F4144',
+        'dark-on-secondary-container': '#D6AFB2',
+        'dark-tertiary': '#9BD3AD',
+        'dark-on-tertiary': '#00391F',
+        'dark-tertiary-container': '#437858',
+        'dark-on-tertiary-container': '#C4FED6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#181212',
+        'dark-on-background': '#ECE0E0',
+        'dark-surface': '#181212',
+        'dark-surface-dim': '#181212',
+        'dark-surface-bright': '#3F3738',
+        'dark-surface-container-lowest': '#120D0D',
+        'dark-surface-container-low': '#201A1A',
+        'dark-surface-container': '#241E1E',
+        'dark-surface-container-high': '#2F2829',
+        'dark-surface-container-highest': '#3A3333',
+        'dark-on-surface': '#ECE0E0',
+        'dark-surface-variant': '#524344',
+        'dark-on-surface-variant': '#D7C1C3',
+        'dark-outline': '#9F8C8D',
+        'dark-outline-variant': '#524344',
+        'dark-inverse-surface': '#ECE0E0',
+        'dark-inverse-on-surface': '#362F2F',
+        'dark-inverse-primary': '#8A4C54',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+      },
+      fontFamily: {
+        'display': ['"Brygada 1918"', 'sans-serif'],
+        'headline': ['"Brygada 1918"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'shutter-tap': '120ms',
+        'surface-enter': '280ms',
+        'countdown-pulse': '450ms',
+      },
+      transitionDelay: {
+        'shutter-tap': '0ms',
+        'surface-enter': '0ms',
+        'countdown-pulse': '0ms',
+      },
+      transitionTimingFunction: {
+        'shutter-tap': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'countdown-pulse': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Brygada+1918:ital,wght@0,500;0,600;1,500&amp;family=Lato:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .film-grain {
+      background-image: radial-gradient(rgba(82, 67, 68, 0.04) 1px, transparent 0);
+      background-size: 16px 16px;
+    }
+    .soft-shadow {
+      box-shadow: 0 18px 40px -14px rgba(82, 67, 68, 0.14);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body film-grain antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation -->
+    <header class="w-full max-w-6xl mx-auto px-lg py-lg flex items-center justify-between gap-md">
+      <a href="#" class="inline-flex items-center gap-sm text-light-on-surface">
+        <span class="font-headline text-headline-md tracking-tight" data-design-text-token="headline-md">Pillowfort</span>
+        <span class="text-light-primary text-title-lg" aria-hidden="true">♡</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-xl">
+        <a href="#how-it-works" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-shutter-tap" data-design-text-token="label-lg">How it works</a>
+        <a href="#filters" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-shutter-tap" data-design-text-token="label-lg">Film filters</a>
+        <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-light-secondary-container text-light-on-secondary-container">
+          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">music_note</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">1 song · 4 poses</span>
+        </span>
+      </nav>
+
+      <div class="flex items-center gap-sm">
+        <!-- COMPONENT: button-secondary -->
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-sm px-lg py-md rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant hover:bg-light-surface-variant active:scale-95 transition-transform duration-shutter-tap ease-shutter-tap">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Join your person</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="flex-1 w-full max-w-6xl mx-auto px-lg pt-lg pb-3xl flex flex-col gap-3xl">
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+
+        <!-- Left Editorial Copy -->
+        <div class="lg:col-span-7 flex flex-col items-start gap-lg">
+          <div class="inline-flex items-center gap-sm px-md py-xs rounded-full bg-light-surface-container-low border border-light-outline-variant">
+            <svg class="w-4 h-4 text-light-primary" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"></path>
+            </svg>
+            <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">4 POSES · 1 SONG · 2 CITIES · 1 MEMORY</span>
+          </div>
+
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">A little photobooth, a little closer.</h1>
+
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">Different cities. Same moment. One photo together. Open your front camera from miles away, listen to the same song, and capture four synchronized vintage frames in real time.</p>
+
+          <div class="flex flex-wrap items-center gap-md pt-xs">
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-sm px-xl py-md rounded-full bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container active:scale-95 transition-transform duration-shutter-tap ease-shutter-tap">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Start a photobooth</span>
+            </button>
+
+            <!-- COMPONENT: button-secondary -->
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-sm px-lg py-md rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant hover:bg-light-surface-variant active:scale-95 transition-transform duration-shutter-tap ease-shutter-tap">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Join your person</span>
+            </button>
+          </div>
+
+          <div class="flex items-center gap-md pt-sm text-light-on-surface-variant">
+            <span class="inline-flex items-center gap-xs font-label text-label-sm" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">lock</span>
+              Private room links
+            </span>
+            <span aria-hidden="true">·</span>
+            <span class="inline-flex items-center gap-xs font-label text-label-sm" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">devices</span>
+              Works on iPhone, Android &amp; Desktop
+            </span>
+          </div>
+        </div>
+
+        <!-- Right Vintage Photo Strip Preview -->
+        <div class="lg:col-span-5 flex justify-center relative">
+          <div class="relative flex items-center justify-center">
+            <!-- Soft pastel backdrop card -->
+            <div class="w-80 bg-blush-ribbon rounded-2xl p-md border border-light-outline-variant soft-shadow rotate-2">
+              <div class="bg-cream-paper rounded-xl p-md border border-light-outline-variant flex flex-col gap-sm">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">TOKYO ↔ LONDON</span>
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">DEC 05</span>
+                </div>
+
+                <!-- 4-frame strip preview -->
+                <div class="grid grid-cols-1 gap-sm">
+                  <div class="grid grid-cols-2 gap-xs rounded-md overflow-hidden bg-light-surface-container p-xs">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrC6PwOkDH47LNQsK83SkmvjaDOW0sY37-qx5y0dW8oApmRupRrX4aq1mAIOmu1bdRdsCW1P3psb7pJcgRkLQrTk1FnjR9TdwYF8GMeCaxI3CIKl2P-YimRvcyzvuMQ2C4Co-U6bDC1wOojoSB2DXHizoqNcou7ALlaRQg9EnPpYGeGL21R4kEt_YWVC4uxzI38Mpeu0d0Jvhsm3ZtzW0rXX7cfbGPm7HSmlJQ4cWKGMMB-fJHg" alt="Maya smiling in Tokyo" class="w-full h-24 object-cover rounded-sm">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDK4Cpj1S7TpXWOOfx_aUw_HuEvnp7B9iK171qWwKqXaZV4glxsl9NaNjF9Sun8gmvO1tnxN8KB-3XXHX3nAfyD9mfG9YEqt2dGqzYyBJ0e02rgTEU9jdJzZpNrE8JFS_LuY5Ak8yigUscQ0u0RUELKGZt8y-hR9zlt-3gncoZIa-6gWsFlbsLiJZ17WxkClMlNra_EMM6P2AhiXiC9pi86U0Mn3eMv18HE_BFgjdYpJnTVAAs" alt="Noah smiling in London" class="w-full h-24 object-cover rounded-sm">
+                  </div>
+                  <div class="grid grid-cols-2 gap-xs rounded-md overflow-hidden bg-light-surface-container p-xs">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAVpZT1ggCElSs-KSzjpMmy9O7j2U0A9uNePN4xlo98XOje7jDJKY8TS4vW8DkqKwLJgU0Bbpr31qgL16tVHxLG548dwu0OGJg6RQ9C4lTF4eBkhdzSKtil1s-j94qWE0vhuqPzaQ1paOc4e9kmP2iOQAbPv-Azy1Yf2Bn6xmyREwGw9p6Den2-mrzAsJa3kEBLNKnmzjOm1ihw4SA1ZS7QY6cH4hqK8Yh_tl3G7my4nIHQlvM" alt="Maya making a hand heart" class="w-full h-24 object-cover rounded-sm">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCBaksZZMlNyGyViTWVVqI8NHDDD5QYzu6peDwcCWwq5KOltMtX9GdWsrTnitKQC7HOIz75FKPCGk_xjaTek0JykNdRR9KS8h9rJwav6w-SAiJy28ihV-ImRdVzlcpBmgBZmYyc7qsEmgTLG__1r_AvnRIFlTp9esXysSzQwWPQ9R_ztZ587c8P0EAmDkbjyggGXuHporPs9J4MbXoBioBz66WlDjw8PB2XheTR_1NZKJwdFQJXJ_Zo" alt="Noah making a hand heart" class="w-full h-24 object-cover rounded-sm">
+                  </div>
+                  <div class="rounded-md overflow-hidden bg-light-surface-container p-xs">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCORc6DIbkXL6z-Mffod-yGjQYbi34JgC4nHqSBPpmJ9IqONtXcTW95KL4EymTrsUCs3EW9mTzPz4AisDLYpfw1veQtqM1oIaiyAKedODCEo8EIKhuh8_fxhEx73cexLPI4J8Tzy9LnrKP6hJwFfVbYrtBZ0HXNVVooos8UpWR0aHh2aVmbd3lMDGmEUEDkkyMiin-DOaCxsEnu8v-Vo5EnhlgDOynurTNEnchChk8aOt7aVhp3" alt="Couple making playful funny faces" class="w-full h-24 object-cover rounded-sm">
+                  </div>
+                  <div class="rounded-md overflow-hidden bg-light-surface-container p-xs">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVZFReR35xM-K0lN2ABmIAjHjd1rxrinZdB_ep8qY_uHN_uKlXLMq_ZZwAjnkuxn1OhsEVNhGUMLOKeV6-YmCAoYpodk491-a5wenaA_C_h8OuliytaDCZZaRemUJPmOggVEcBHpSacKEt0Sx2vf7_V6-qdC-Indv2drcfDP79yuyUWBGonlYLfKshxKhWDZ-jwlKER0cDuw7mWtRG9ClGD9LwNLU9YKJYuGLSOTA--C-Rdsk" alt="Couple blowing kisses to camera" class="w-full h-24 object-cover rounded-sm">
+                  </div>
+                </div>
+
+                <div class="pt-xs flex flex-col items-center gap-xs text-center">
+                  <p class="font-headline text-title-md italic text-light-on-surface" data-design-text-token="title-md">Two cities, one memory ♡</p>
+                  <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">MAYA &amp; NOAH · PILLOWFORT</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Music Pill -->
+            <div class="absolute -bottom-4 -left-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-md py-sm soft-shadow flex items-center gap-sm">
+              <span class="w-8 h-8 rounded-full bg-light-secondary-container text-light-on-secondary-container inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">music_note</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Now playing together</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Laufey — From The Start</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works Section -->
+      <section id="how-it-works" class="flex flex-col gap-lg">
+        <div class="flex flex-col gap-xs max-w-xl">
+          <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">HOW IT WORKS</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Five quiet steps to your shared strip.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-md items-stretch">
+          <article class="h-full rounded-xl bg-light-surface-container-lowest p-md border border-light-outline-variant flex flex-col gap-sm">
+            <span class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container inline-flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">1</span>
+            <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Create a private room</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Open a cozy, invite-only booth with a unique room code.</p>
+          </article>
+
+          <article class="h-full rounded-xl bg-light-surface-container-lowest p-md border border-light-outline-variant flex flex-col gap-sm">
+            <span class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container inline-flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">2</span>
+            <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Invite your favorite person</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Send the link across time zones and wait together in the lobby.</p>
+          </article>
+
+          <article class="h-full rounded-xl bg-light-surface-container-lowest p-md border border-light-outline-variant flex flex-col gap-sm">
+            <span class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container inline-flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">3</span>
+            <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Connect both cameras</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Turn on your front cameras and press play on your session song.</p>
+          </article>
+
+          <article class="h-full rounded-xl bg-light-surface-container-lowest p-md border border-light-outline-variant flex flex-col gap-sm">
+            <span class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container inline-flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">4</span>
+            <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Take 4 synced pictures</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Follow the guided poses with a synchronized 3-2-1 countdown.</p>
+          </article>
+
+          <article class="h-full rounded-xl bg-light-surface-container-lowest p-md border border-light-outline-variant flex flex-col gap-sm">
+            <span class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container inline-flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">5</span>
+            <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Download memories</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Pick a vintage film filter, save your photo strip, or print it out.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Film Filters Preview -->
+      <section id="filters" class="rounded-2xl bg-light-surface-container-low border border-light-outline-variant p-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-lg">
+        <div class="flex flex-col gap-xs max-w-lg">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Seven film-inspired looks, ready for your strip.</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Switch between Original, Black &amp; White, Warm, Cool, Vintage Film, Soft Glow, and HD Enhance before saving.</p>
+        </div>
+        <div class="flex flex-wrap gap-sm">
+          <span class="px-md py-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Vintage Film</span>
+          <span class="px-md py-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">Warm Filter</span>
+          <span class="px-md py-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">Soft Glow</span>
+          <span class="px-md py-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">Black &amp; White</span>
+          <span class="px-md py-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">Cool Filter</span>
+          <span class="px-md py-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">HD Enhance</span>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full max-w-6xl mx-auto px-lg py-lg border-t border-light-outline-variant flex flex-col sm:flex-row items-center justify-between gap-md text-light-on-surface-variant">
+      <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Pillowfort ♡</span>
+      <span class="font-body text-body-md" data-design-text-token="body-md">Two cities, one memory. Private by design.</span>
+    </footer>
+  </div>
+
+
+</body></html>
