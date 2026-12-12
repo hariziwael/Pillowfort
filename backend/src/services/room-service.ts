@@ -190,11 +190,12 @@ export function joinRoom(request: JoinRoomRequest): {
     cameraReady: false,
   };
 
-  // Update room
+  // Update room - READY only when 2 participants present
+  const willHaveTwo = room.participants.length + 1 >= 2;
   const updatedRoom: Room = {
     ...room,
     participants: [...room.participants, participant],
-    status: room.participants.length >= 1 ? 'READY' : 'WAITING',
+    status: willHaveTwo ? 'READY' : 'WAITING',
   };
 
   // Replace old room with updated one
